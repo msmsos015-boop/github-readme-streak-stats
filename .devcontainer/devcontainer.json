@@ -2,5 +2,11 @@
   "build": {
     "dockerfile": "Dockerfile"
   },
+  "features": {
+    "ghcr.io/github/copilot-host/copilotd:prerelease": {
+      "repositories": ""
+    }
+  },
   "onCreateCommand": "/workspaces/github-readme-streak-stats/.devcontainer/on-create.sh",
-  "postCreateCommand": "/workspaces/github-readme-streak-stats/.devcontainer/post-create.sh"}
+  "postCreateCommand": "/workspaces/github-readme-streak-stats/.devcontainer/post-create.sh"
+}
